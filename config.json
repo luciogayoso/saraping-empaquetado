@@ -1,0 +1,7 @@
+{
+    "amazon_tracking_id": "tu_id_afiliado-20",
+    "precio_maximo": 1000,
+    "terminos_busqueda": ["laptop gaming", "macbook air"],
+    "check_delay_min": 5,
+    "check_delay_max": 10
+}
